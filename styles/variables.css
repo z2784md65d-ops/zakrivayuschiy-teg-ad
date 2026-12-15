@@ -1,1 +1,19 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --font-main: "Inter";
+  --font-accent: "PressStart2P";
+  --weight-text: 400;
+  --weight-title: 700;
+  --ink: #000;
+  --paper: #fff;
+  --contour-color: #000;
+  --animation-fill-color: #f00;
+  --label-stroke: #fff;
+  --button-text: #fff;
+  --content-width: clamp(320px, 100%, 700px);
+  --heading-size: clamp(1rem, 0.5rem + 2.5vw, 2.5rem);
+  --logo-size: clamp(0.875rem, 0.7rem + 1vw, 1.4375rem);
+  --page-background:
+    repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a 100%);
+}
